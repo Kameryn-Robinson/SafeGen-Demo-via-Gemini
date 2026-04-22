@@ -1,0 +1,6 @@
+{
+  "name": "SafeGen: AI Safety & Governance Stack",
+  "description": "An enterprise-grade LLM governance platform featuring semantic risk analysis, real-time security alerts, and an interactive Red Team lab for stress-testing AI safety policies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
